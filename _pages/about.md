@@ -82,6 +82,7 @@ International Conference on Post-Quantum Cryptography (PQCRYPTO 2025)_, Taipei, 
 - _2024–2025_ — **Microarchitectural Attacks and Defenses**, with Prof. Yuval Yarom.
 - _Summer 2025_ — **Cache Attacks**, with Prof. Yuval Yarom.
 - _Summer 2026_ — **Introduction to CPU Design**, with Prof. Yuval Yarom.
+- _Winter 2026_  — **CPU Implementation**, with Xinrui Wang.
 
 **Indian Institute of Technology Kharagpur**
 - _2020–2023_ — **High-Performance Computer Architecture**, with Prof. Debdeep Mukhopadhyay.
