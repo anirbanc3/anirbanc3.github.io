@@ -16,6 +16,7 @@ My research focuses on microarchitectural and hardware security, particularly si
 ***
 
 # News
+* **December 2026** — Preprint [available](https://arxiv.org/pdf/2612.21982) <em>GPUSCOPE: High-Frequency GPU Side Channels in the Browser via Command Queue Contention</em> co-authored with Tobias Wienand and Flavio Toffalini.
 * **December 2026** — Presentation titled <em>"They don't care about this": A Systematic Study of TEE Build Reproducibility in the Wild</em> accepted at <strong>RWC 2027</strong>.
 * **November 2026** — Preprint [available](https://arxiv.org/abs/2611.00282) <em>Randomized Caches in Hardware: Challenges and Trade-offs</em> co-authored with Xinrui Wang, Pascal Kosak, Christof Paar, Daniel Genkin, and Yuval Yarom.
 * **October 2026**  — Assigned [CVE-2026-18036](https://www.cve.org/CVERecord?id=CVE-2026-18036) and [CVE-2026-18040](https://www.cve.org/CVERecord?id=CVE-2026-18040) and for discovering timing leakage in HQC and NTRU implementations, resp., in BouncyCastle.
